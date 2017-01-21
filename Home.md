@@ -1,1 +1,5 @@
-Welcome to the Java wiki!
+## Java
+
+- 자바 공부한 것 올리는 곳.
+
+- 이론이나 예제 등.
